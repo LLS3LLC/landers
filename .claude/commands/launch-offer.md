@@ -127,7 +127,9 @@ Use absolute live URLs: `<Site URL from CLAUDE.md><slug>/<file>`. Don't link to 
 - Every CTA points to the affiliate link (or placeholder) with the right `sub` tag.
 - No invented testimonials, ratings, results, or specific savings/income numbers.
 - Social Proof and Fear pages follow the guardrails in CLAUDE.md.
-- Every dashboard link matches a file that exists.
+- The campaign is registered in `_campaigns/registry.json` (next CAM ID, status, destination, network).
+- Every dashboard link matches a file that exists, and every `github.io` address in `<slug>/` starts
+  with the Site URL (never `chanelgit.github.io` or any other site).
 - Every `img/` path on every page points to a file in `<slug>/img/` (no hotlinked images), `img/logo.svg`
   exists, and the publisher name is the same on all 3 pages.
 - `privacy.html` and `terms.html` exist, every lander's footer has the LEGAL block with the right

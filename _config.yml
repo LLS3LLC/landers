@@ -1,5 +1,7 @@
 # GitHub Pages settings for the Campaign Agent.
-# Only campaign pages (landers + dashboards) are published. The system files below stay private.
+# Only campaign pages (landers, dashboards, status pages) and the portfolio are published.
+# The system files and campaign working notes below stay off the site (they are still
+# visible in the public repository, so they never contain credentials).
 exclude:
   - CLAUDE.md
   - RUNBOOK.md
@@ -9,3 +11,10 @@ exclude:
   - "**/research.md"
   - "*/ad-copy.md"
   - "**/ad-copy.md"
+  - "*/*.md"
+  - neuagehealth/brief.md
+  - neuagehealth/compliance.md
+  - neuagehealth/content-plan.md
+  - neuagehealth/seo.md
+  - neuagehealth/tracking.md
+  - neuagehealth/qr

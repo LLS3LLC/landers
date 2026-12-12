@@ -5,11 +5,11 @@ Headlines are 40 characters max and descriptions 30 max (checked).
 
 **Before launch:** start with no Special Ad Category. If Meta rejects or flags an ad, re-launch that campaign under the category it names (Financial Products and Services or Housing); that removes age, gender and ZIP targeting. Keep ads free of personal attributes: describe a scenario, never assert facts about the viewer (their home's age, their finances).
 
-Placeholder affiliate link in use: `https://example.com/offer`. Swap it with `/swap-link home-warranty-2 <link>`.
+Placeholder affiliate link in use: `https://example.com/offer`. Swap it with `/swap-link example-campaign <link>`.
 
 ## Pain Point (Advertorial)
 
-**Landing page:** https://chanelgit.github.io/landers/home-warranty-2/pain.html
+**Landing page:** https://lls3llc.github.io/landers/example-campaign/pain.html
 
 ### Hooks
 
@@ -48,7 +48,7 @@ Placeholder affiliate link in use: `https://example.com/offer`. Swap it with `/s
 
 ## Curiosity (Quiz)
 
-**Landing page:** https://chanelgit.github.io/landers/home-warranty-2/curiosity.html
+**Landing page:** https://lls3llc.github.io/landers/example-campaign/curiosity.html
 
 ### Hooks
 
@@ -87,7 +87,7 @@ Placeholder affiliate link in use: `https://example.com/offer`. Swap it with `/s
 
 ## Direct Benefit (Quiz)
 
-**Landing page:** https://chanelgit.github.io/landers/home-warranty-2/benefit.html
+**Landing page:** https://lls3llc.github.io/landers/example-campaign/benefit.html
 
 ### Hooks
 

@@ -1,0 +1,32 @@
+{
+  "_about": "LS3 LLC campaign inventory. One entry per campaign. Not published on the site (folders starting with _ are excluded), but visible in the public repo: no credentials or private data here.",
+  "updated": "2026-12-11",
+  "status_values": ["development", "ready-for-approval", "approved", "active", "paused", "retired"],
+  "campaigns": [
+    {
+      "id": "CAM-001",
+      "name": "Neuage Health",
+      "directory": "neuagehealth/",
+      "status": "development",
+      "status_note": "Framework only. No product claims published and no commercial traffic until Neumi promotional permissions are confirmed (see neuagehealth/compliance.md).",
+      "type": "distributor (direct sales), not an affiliate network offer",
+      "merchant": "Neumi (manufacturer)",
+      "seller_of_record": "Neumi; LS3 principal promotes as an Independent Member (distributor account: Jazdaddy)",
+      "destination": "https://neuagehealth.com",
+      "destination_verified": "2026-12-11: loads; storefront titled 'You are shopping with Jazdaddy'; UTM parameters do not break it",
+      "category": "Glutathione dietary supplement",
+      "vertical_rules": "Health / dietary supplement",
+      "network": null,
+      "payout": "Per Neumi compensation plan (not recorded here)",
+      "traffic_sources": "Pending Neumi Compliance answers",
+      "tracking": {
+        "utm_campaign": "cam-001",
+        "scheme": "see neuagehealth/tracking.md"
+      },
+      "public_urls": {
+        "status_page": "https://lls3llc.github.io/landers/neuagehealth/"
+      }
+    }
+  ],
+  "example_entries_excluded": ["example-campaign/ is the kit's demo, not an LS3 campaign"]
+}

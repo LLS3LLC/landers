@@ -12,9 +12,9 @@
 - **Credentials:** this repo is public. Never write an API key, token, password, tracker login,
   or private business information into any file here. Affiliate and tracker *links* are fine.
 - **Legal business name:** `LS3 LLC`
-- **Contact email:** `[contact@yourdomain.com]`
-- **Mailing address:** `[Street, City, State ZIP, Country]`
-- **Governing law:** `[State / Country]`
+- **Contact email:** `support@lls3llc.com`
+- **Mailing address:** `296 Route 59, Unit 3002, Suffern, NY 10901, USA`
+- **Governing law:** `New York, USA`
   (These four fill the Privacy Policy and Terms on every campaign. While they're in [brackets], the
   pages show them highlighted and the dashboard warns. Change them here, then run `/legal all`.)
 
@@ -279,6 +279,27 @@ Don't mention it otherwise.
 - Ad copy follows the same rules as the pages. "Story-style" ads are written as a
   second-person scenario ("You open the renewal email…"), never as a made-up
   first-person customer experience.
+
+## Links: always this site
+Every dashboard link, page URL and ad-copy URL uses the Site URL in Settings
+(`https://lls3llc.github.io/landers/<slug>/...`). The kit shipped with links to its author's site
+(`chanelgit.github.io`); never copy those or any other github.io address into a campaign. Before
+every deploy, search the campaign folder for `github.io` and fix any address that isn't the Site URL.
+
+`example-campaign/` is the kit's home-warranty demo, kept only as a reference. LS3 has no home
+warranty offer: never send traffic to it or copy its affiliate link, and use it only as a model
+for structure and style.
+
+## Campaign inventory and the publisher portfolio
+- `_campaigns/registry.json` lists every LS3 campaign (ID, directory, status, destination,
+  network, tracking). Register each new campaign there with the next ID (`CAM-002`, ...) and use
+  the lowercase ID as `utm_campaign`. Only campaigns with status `active` may receive traffic.
+  See `_campaigns/README.md`.
+- Each campaign keeps its own directory. Distributor campaigns (CAM-001, Neumi) follow the
+  manufacturer's distributor policy on top of these rules: read `<slug>/compliance.md` first.
+- `partners/` is LS3 LLC's public publisher portfolio for networks and advertisers. Keep it
+  accurate: properties stay labeled "In development" until LS3 management says otherwise, and it
+  never shows traffic, audience or revenue figures that aren't verified.
 
 ## Deploying
 Commit with a clear message ("Launch campaign: Auto Insurance") and push to `main`.

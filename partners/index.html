@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LS3 LLC | Publisher Portfolio</title>
+<meta name="description" content="LS3 LLC is an independent publisher and performance marketer building compliant, owned-media campaigns. Publisher portfolio for affiliate networks, advertisers and merchants.">
+<link rel="canonical" href="https://lls3llc.github.io/landers/partners/">
+<meta property="og:title" content="LS3 LLC | Publisher Portfolio">
+<meta property="og:description" content="Independent publisher and performance marketer building compliant, owned-media campaigns.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lls3llc.github.io/landers/partners/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #14202e; --muted: #556373; --rule: #e3e7ec; --wash: #f5f7f9;
+    --brand: #0f4c5c; --brand-ink: #0b3a46; --accent: #c8842b; --dev: #8a5a00; --dev-bg: #fff4dc;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font: 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: #fff; }
+  a { color: var(--brand); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 22px; }
+
+  /* header */
+  .top { border-bottom: 1px solid var(--rule); background: #fff; position: sticky; top: 0; z-index: 5; }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 62px; gap: 16px; }
+  .mark { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-weight: 700; letter-spacing: -.01em; }
+  .mark span.logo { width: 34px; height: 34px; border-radius: 8px; background: var(--brand); color: #fff; display: grid; place-items: center; font: 700 15px/1 Inter, sans-serif; letter-spacing: .02em; }
+  .top nav { display: flex; gap: 18px; font-size: 14px; }
+  .top nav a { color: var(--muted); text-decoration: none; }
+  .top nav a:hover { color: var(--brand); }
+  .top .cta { background: var(--brand); color: #fff !important; padding: 8px 14px; border-radius: 8px; font-weight: 600; }
+
+  /* hero */
+  .hero { background: linear-gradient(180deg, #f2f6f7 0%, #fff 100%); border-bottom: 1px solid var(--rule); }
+  .hero .wrap { padding-top: 64px; padding-bottom: 56px; }
+  .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
+  h1 { font: 700 44px/1.1 "Source Serif 4", Georgia, serif; letter-spacing: -.02em; max-width: 760px; }
+  .lede { font-size: 19px; color: var(--muted); max-width: 680px; margin-top: 18px; }
+  .hero .actions { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 12px 20px; border-radius: 9px; font-weight: 600; text-decoration: none; }
+  .btn.primary { background: var(--brand); color: #fff; }
+  .btn.ghost { border: 1px solid var(--rule); color: var(--ink); background: #fff; }
+  .status { margin-top: 30px; display: inline-flex; gap: 10px; align-items: flex-start; background: #fff; border: 1px solid var(--rule); border-radius: 10px; padding: 12px 16px; font-size: 14px; color: var(--muted); max-width: 680px; }
+  .status b { color: var(--ink); }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); margin-top: 7px; flex: none; }
+
+  /* sections */
+  section { padding: 64px 0; border-bottom: 1px solid var(--rule); }
+  section.alt { background: var(--wash); }
+  .num { font: 600 13px/1 Inter, sans-serif; color: var(--accent); letter-spacing: .08em; text-transform: uppercase; margin-bottom: 10px; }
+  h2 { font: 700 30px/1.2 "Source Serif 4", Georgia, serif; letter-spacing: -.01em; margin-bottom: 14px; }
+  h3 { font-size: 17px; margin-bottom: 6px; letter-spacing: -.005em; }
+  .intro { color: var(--muted); max-width: 720px; margin-bottom: 30px; font-size: 17px; }
+  .grid { display: grid; gap: 18px; grid-template-columns: repeat(3, 1fr); }
+  .grid.two { grid-template-columns: repeat(2, 1fr); }
+  .card { background: #fff; border: 1px solid var(--rule); border-radius: 12px; padding: 22px; }
+  .card p, .card li { color: var(--muted); font-size: 15px; }
+  .card ul { padding-left: 18px; margin-top: 8px; }
+  .card li { margin: 4px 0; }
+  .steps { counter-reset: s; display: grid; gap: 14px; grid-template-columns: repeat(3, 1fr); }
+  .step { background: #fff; border: 1px solid var(--rule); border-radius: 12px; padding: 20px 20px 18px; position: relative; }
+  .step::before { counter-increment: s; content: counter(s); position: absolute; top: 18px; right: 18px; width: 26px; height: 26px; border-radius: 50%; background: var(--brand); color: #fff; font: 600 13px/26px Inter, sans-serif; text-align: center; }
+  .step h3 { padding-right: 36px; }
+  .step p { color: var(--muted); font-size: 15px; }
+  .check { list-style: none; display: grid; gap: 10px; grid-template-columns: repeat(2, 1fr); }
+  .check li { padding-left: 28px; position: relative; color: var(--ink); font-size: 15px; }
+  .check li::before { content: ""; position: absolute; left: 0; top: 4px; width: 16px; height: 16px; border-radius: 4px; background: var(--brand); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M6.2 11.4 2.8 8l1.1-1.1 2.3 2.3 5.9-5.9 1.1 1.1z'/%3E%3C/svg%3E") center/16px no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M6.2 11.4 2.8 8l1.1-1.1 2.3 2.3 5.9-5.9 1.1 1.1z'/%3E%3C/svg%3E") center/16px no-repeat; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .03em; padding: 3px 9px; border-radius: 999px; background: var(--dev-bg); color: var(--dev); margin-bottom: 12px; }
+  .qr { display: grid; grid-template-columns: 200px 1fr; gap: 28px; align-items: center; }
+  .qr figure { background: #fff; border: 1px solid var(--rule); border-radius: 12px; padding: 14px; text-align: center; }
+  .qr figure img { width: 100%; height: auto; display: block; }
+  .qr figcaption { font-size: 12px; color: var(--muted); margin-top: 8px; }
+  code { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: #eef2f5; padding: 2px 6px; border-radius: 5px; word-break: break-all; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; background: #fff; border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { background: #eef3f5; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  tr:last-child td { border-bottom: 0; }
+  .contact { display: grid; grid-template-columns: 1.2fr 1fr; gap: 24px; align-items: start; }
+  .contact .card { padding: 26px; }
+  address { font-style: normal; color: var(--ink); line-height: 1.8; }
+
+  footer { padding: 34px 0 44px; font-size: 13px; color: var(--muted); }
+  footer p + p { margin-top: 8px; }
+
+  @media (max-width: 860px) {
+    .grid, .steps { grid-template-columns: 1fr 1fr; }
+    .top nav a:not(.cta) { display: none; }
+  }
+  @media (max-width: 600px) {
+    h1 { font-size: 33px; }
+    .lede { font-size: 17px; }
+    .grid, .grid.two, .steps, .check, .qr, .contact { grid-template-columns: 1fr; }
+    .qr figure { max-width: 220px; }
+    section { padding: 48px 0; }
+    th, td { padding: 10px; font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top"><span class="logo">LS3</span>LS3 LLC</a>
+    <nav aria-label="Sections">
+      <a href="#overview">Overview</a>
+      <a href="#methodology">Methodology</a>
+      <a href="#properties">Properties</a>
+      <a href="#standards">Standards</a>
+      <a class="cta" href="#partner">Partner with us</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">Publisher portfolio</p>
+    <h1>Compliant performance marketing, built on owned media.</h1>
+    <p class="lede">LS3 LLC is an independent publisher and performance marketer. We research audiences, produce original content and run tested landing-page campaigns for advertisers, merchants and affiliate networks, with disclosure and compliance built into every page.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:support@lls3llc.com?subject=Partnership%20inquiry%20-%20LS3%20LLC">Contact our team</a>
+      <a class="btn ghost" href="#capabilities">View capabilities</a>
+    </div>
+    <p class="status"><span class="dot"></span><span><b>Where we are today:</b> LS3 LLC is an early-stage publisher. Our media properties are in development, and we publish no traffic, audience or revenue figures until they can be verified.</span></p>
+  </div>
+</div>
+
+<main>
+
+<!-- 1. Corporate overview -->
+<section id="overview">
+  <div class="wrap">
+    <p class="num">01 · Corporate overview</p>
+    <h2>About LS3 LLC</h2>
+    <p class="intro">LS3 LLC is a business based in Suffern, New York. We operate as a publisher: we create content and landing pages, send qualified visitors to advertisers' offers, and are paid on performance (a lead, sale or other defined action).</p>
+    <div class="grid">
+      <div class="card"><h3>What we do</h3><p>Audience research, original content, landing pages, advertising copy and campaign measurement for performance-based (CPA, CPL and CPS) programs.</p></div>
+      <div class="card"><h3>How we work</h3><p>Small, structured tests first. Pages and creatives are submitted for advertiser or network approval before any traffic runs, and we scale only what performs and stays compliant.</p></div>
+      <div class="card"><h3>What we will not do</h3><p>No fabricated testimonials, reviews or statistics, no fake urgency, no incentivized or content-locked traffic, and no unsupported health, income or savings claims.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Methodology -->
+<section id="methodology" class="alt">
+  <div class="wrap">
+    <p class="num">02 · Digital publishing &amp; performance marketing methodology</p>
+    <h2>A repeatable, test-first process</h2>
+    <p class="intro">Every campaign follows the same documented steps, so results are comparable and every page can be audited.</p>
+    <div class="steps">
+      <div class="step"><h3>Offer review</h3><p>We confirm the advertiser, product, payout terms and allowed traffic sources, and check the offer against the ad platform's policies before writing anything.</p></div>
+      <div class="step"><h3>Audience research</h3><p>We build a customer profile: who the buyer is, the problems they want solved, what they have already tried and where they spend time online.</p></div>
+      <div class="step"><h3>Angle selection</h3><p>We score five messaging angles (pain point, curiosity, social proof, consequences, direct benefit) and build pages for the strongest three, within vertical-specific guardrails.</p></div>
+      <div class="step"><h3>Page production</h3><p>Each angle gets its own landing page in the format that fits the audience and traffic source: editorial advertorial, direct-response page or short quiz.</p></div>
+      <div class="step"><h3>Approval</h3><p>Pages and creatives go to the advertiser or network for review. Nothing runs until it is approved.</p></div>
+      <div class="step"><h3>Test &amp; measure</h3><p>A small budget is split evenly across the three angles at the same time. Results are judged on network-reported conversions, then the winner is refined and scaled.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3-5. Capabilities -->
+<section id="capabilities">
+  <div class="wrap">
+    <p class="num">03 · Original content production</p>
+    <h2>Capabilities</h2>
+    <p class="intro">Content is produced in-house through our AI Enterprise content infrastructure and reviewed before publication for accuracy, disclosure and compliance.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Written content</h3>
+        <ul><li>Editorial-style advertorials</li><li>Educational articles and guides</li><li>Advertising copy per platform</li><li>Search titles and descriptions</li></ul>
+      </div>
+      <div class="card">
+        <h3>Video &amp; social content</h3>
+        <ul><li>Short-form video scripts (Reels, Shorts, TikTok)</li><li>Platform-native social posts</li><li>Hooks and captions per angle</li></ul>
+      </div>
+      <div class="card">
+        <h3>Visual assets</h3>
+        <ul><li>Feed and native ad images sized per platform</li><li>Owned or public-domain (CC0) photography only</li><li>No people presented as customers or experts</li></ul>
+      </div>
+    </div>
+
+    <div style="height:46px"></div>
+    <p class="num">04 · Social media &amp; audience development</p>
+    <h2 style="font-size:24px">Social media and audience development strategy</h2>
+    <p class="intro">Our owned channels are in development. Our approach to building them:</p>
+    <ul class="check">
+      <li>Educational, platform-native content before promotion</li>
+      <li>Clear paid-partnership and affiliate disclosures on every promotional post</li>
+      <li>Organic growth only: no purchased followers, likes or engagement</li>
+      <li>Each property builds its own audience around one subject</li>
+      <li>Social content follows the same claim rules as our landing pages</li>
+      <li>Audience figures will be shared with partners once verifiable</li>
+    </ul>
+
+    <div style="height:46px"></div>
+    <p class="num">05 · Campaign landing page capabilities</p>
+    <h2 style="font-size:24px">Landing pages built for review and conversion</h2>
+    <p class="intro">Our campaign system produces fast, self-contained pages in three formats. A <a href="../example-campaign/">sample campaign</a> shows the finished output (a demonstration using placeholder links, not an active offer).</p>
+    <table>
+      <thead><tr><th>Format</th><th>What it is</th><th>Best suited to</th></tr></thead>
+      <tbody>
+        <tr><td><b>Advertorial</b></td><td>Editorial-style article that explains a problem and presents the offer, clearly labeled as advertising</td><td>Native and social traffic</td></tr>
+        <tr><td><b>Direct</b></td><td>Short page: headline, key benefits and a call to action above the fold</td><td>Search (PPC) traffic</td></tr>
+        <tr><td><b>Quiz</b></td><td>Three or four quick questions, then the visitor continues to the offer</td><td>Cold social traffic</td></tr>
+      </tbody>
+    </table>
+    <div style="height:18px"></div>
+    <ul class="check">
+      <li>Mobile-first, lightweight pages (images compressed to WebP)</li>
+      <li>Privacy policy, terms and contact on every campaign</li>
+      <li>Platform-specific disclaimers (Meta, Google, Microsoft, TikTok, native)</li>
+      <li>Click-ID pass-through for network and tracker attribution</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 6. QR -->
+<section id="qr" class="alt">
+  <div class="wrap">
+    <p class="num">06 · QR-code marketing &amp; campaign attribution</p>
+    <h2>Offline placements, measured online</h2>
+    <div class="qr">
+      <figure>
+        <img src="img/qr-portfolio.svg" alt="QR code that opens this LS3 LLC publisher portfolio" width="200" height="200">
+        <figcaption>Scan: opens this portfolio, tagged as a QR visit</figcaption>
+      </figure>
+      <div>
+        <p class="intro" style="margin-bottom:14px">Every printed or offline placement gets its own QR code carrying standard campaign tags, so each flyer, card or display can be measured separately. Codes point to our own campaign pages rather than directly to an offer, so a destination can be updated without reprinting.</p>
+        <p style="font-size:14px;color:var(--muted)">Example tagging (the code on the left):<br><code>?utm_source=qr&amp;utm_medium=print&amp;utm_campaign=ls3-portfolio</code></p>
+        <p style="font-size:14px;color:var(--muted);margin-top:10px">Printed material for a merchant is distributed only after that merchant approves it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Measurement -->
+<section id="measurement">
+  <div class="wrap">
+    <p class="num">07 · Campaign performance measurement</p>
+    <h2>How we measure results</h2>
+    <p class="intro">We treat the advertiser's or network's conversion reporting as the source of truth, and connect every click to it.</p>
+    <div class="grid">
+      <div class="card"><h3>Attribution</h3><p>Each campaign, angle and placement carries its own campaign ID and tags. Tracker click IDs are passed through our pages to the offer, so every conversion can be matched to its source.</p></div>
+      <div class="card"><h3>Metrics</h3><ul><li>Landing-page click-through rate</li><li>Conversion rate and cost per acquisition</li><li>Earnings per click (EPC) and return on ad spend</li></ul></div>
+      <div class="card"><h3>Decisions</h3><p>Angles are tested side by side with equal budgets. We judge results against benchmarks for each traffic source, pause what underperforms and report findings to partners openly.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Standards -->
+<section id="standards" class="alt">
+  <div class="wrap">
+    <p class="num">08 · Affiliate disclosures &amp; editorial standards</p>
+    <h2>Standards we hold every page to</h2>
+    <div class="grid two">
+      <div class="card">
+        <h3>Disclosure</h3>
+        <ul>
+          <li>Every campaign page discloses that LS3 LLC may be paid when visitors act on an offer.</li>
+          <li>Editorial-style pages are labeled "Advertisement".</li>
+          <li>Social posts carry platform-standard paid-partnership disclosures.</li>
+          <li>We never present ourselves as a merchant, lender, insurer or medical provider.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Claims &amp; content</h3>
+        <ul>
+          <li>No invented testimonials, reviews, ratings or "as seen on" logos.</li>
+          <li>No specific savings, income or results figures unless the advertiser supplies and supports them.</li>
+          <li>Health content uses only claims the manufacturer has approved, with the required FDA statement for dietary supplements.</li>
+          <li>Finance content carries "not financial advice" disclosures and makes no income claims.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Properties -->
+<section id="properties">
+  <div class="wrap">
+    <p class="num">09 · Media properties</p>
+    <h2>Developing media properties</h2>
+    <p class="intro">The following LS3 LLC properties are in development. They are not yet established or revenue-generating, and we will share audience and performance data with partners as it becomes verifiable.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="badge">In development</span>
+        <h3>Bust A U-Turn Production</h3>
+        <p>A media production property of LS3 LLC, being developed to produce original video and creative content.</p>
+      </div>
+      <div class="card">
+        <span class="badge">In development</span>
+        <h3>Debt Relief with Lloyd</h3>
+        <p>A media property in development covering personal debt topics for consumers. Content will be educational, will carry finance disclosures and will not constitute financial advice.</p>
+      </div>
+      <div class="card">
+        <span class="badge">In development</span>
+        <h3>AI Enterprise</h3>
+        <p>LS3 LLC's content production and marketing infrastructure: the systems we use to research, draft, produce and manage campaign content and landing pages, with human review before publication.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. Partnership -->
+<section id="partner" class="alt">
+  <div class="wrap">
+    <p class="num">10 · Commercial partnership opportunities</p>
+    <h2>Work with LS3 LLC</h2>
+    <p class="intro">We are building relationships with affiliate networks, advertisers and merchants whose offers we can promote accurately and compliantly.</p>
+    <div class="contact">
+      <div class="card">
+        <h3>What we are looking for</h3>
+        <ul>
+          <li>CPA, CPL and CPS programs with clearly identified advertisers and products</li>
+          <li>US offers that allow social, native or search traffic to publisher landing pages</li>
+          <li>Verticals including insurance, home services, software, consumer education and compliant health &amp; wellness</li>
+          <li>Partners who review creatives before launch</li>
+        </ul>
+        <h3 style="margin-top:18px">What partners can expect</h3>
+        <ul>
+          <li>Pages and creatives submitted for approval before any traffic</li>
+          <li>Accurate representation of your product and brand guidelines</li>
+          <li>Transparent communication on tests and results</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Contact</h3>
+        <address>
+          <b>LS3 LLC</b><br>
+          296 Route 59, Unit 3002<br>
+          Suffern, NY 10901, USA<br>
+          <a href="mailto:support@lls3llc.com">support@lls3llc.com</a>
+        </address>
+        <p style="margin-top:16px"><a class="btn primary" href="mailto:support@lls3llc.com?subject=Partnership%20inquiry%20-%20LS3%20LLC">Email us</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; <span id="yr">2026</span> LS3 LLC. All rights reserved.</p>
+    <p>Affiliate disclosure: LS3 LLC is a publisher and may receive compensation when visitors take action on offers promoted in its campaigns. This portfolio describes capabilities and properties in development; it contains no performance, audience or revenue figures.</p>
+  </div>
+</footer>
+<script>try{document.getElementById('yr').textContent=new Date().getFullYear()}catch(e){}</script>
+</body>
+</html>
