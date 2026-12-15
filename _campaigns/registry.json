@@ -1,14 +1,21 @@
 {
   "_about": "LS3 LLC campaign inventory. One entry per campaign. Not published on the site (folders starting with _ are excluded), but visible in the public repo: no credentials or private data here.",
-  "updated": "2026-12-11",
-  "status_values": ["development", "ready-for-approval", "approved", "active", "paused", "retired"],
+  "updated": "2026-12-15",
+  "status_values": [
+    "development",
+    "ready-for-approval",
+    "approved",
+    "active",
+    "paused",
+    "retired"
+  ],
   "campaigns": [
     {
       "id": "CAM-001",
       "name": "Neuage Health",
       "directory": "neuagehealth/",
-      "status": "development",
-      "status_note": "Framework only. No product claims published and no commercial traffic until Neumi promotional permissions are confirmed (see neuagehealth/compliance.md).",
+      "status": "approved",
+      "status_note": "Organic direct-to-store launch approved per existing campaign status page; paid advertising and original promotional assets remain subject to manufacturer guidance.",
       "type": "distributor (direct sales), not an affiliate network offer",
       "merchant": "Neumi (manufacturer)",
       "seller_of_record": "Neumi; LS3 principal promotes as an Independent Member (distributor account: Jazdaddy)",
@@ -18,7 +25,7 @@
       "vertical_rules": "Health / dietary supplement",
       "network": null,
       "payout": "Per Neumi compensation plan (not recorded here)",
-      "traffic_sources": "Pending Neumi Compliance answers",
+      "traffic_sources": "Organic social direct to official store; paid advertising on hold",
       "tracking": {
         "utm_campaign": "cam-001",
         "scheme": "see neuagehealth/tracking.md"
@@ -26,7 +33,53 @@
       "public_urls": {
         "status_page": "https://lls3llc.github.io/landers/neuagehealth/"
       }
+    },
+    {
+      "id": "CAM-002",
+      "name": "NovaCast",
+      "directory": "novacast/",
+      "status": "ready-for-approval",
+      "destination": "https://aczmediagroup.com/Jazdaddy",
+      "status_note": "Landing page committed; live deployment and attribution unverified.",
+      "public_urls": {
+        "landing_page": "https://lls3llc.github.io/landers/novacast/"
+      }
+    },
+    {
+      "id": "CAM-003",
+      "name": "Credit King",
+      "directory": "credit-king/",
+      "status": "ready-for-approval",
+      "destination": "https://www.skool.com/the-obsessed-community-9295/about?ref=99321481bb9b4956a1817798c18e61d9",
+      "status_note": "Landing page committed; live deployment and attribution unverified.",
+      "public_urls": {
+        "landing_page": "https://lls3llc.github.io/landers/credit-king/"
+      }
+    },
+    {
+      "id": "CAM-004",
+      "name": "Credit Roadmap",
+      "directory": "credit-roadmap/",
+      "status": "ready-for-approval",
+      "destination": null,
+      "status_note": "Email inquiry only; checkout or lead capture backend not configured.",
+      "public_urls": {
+        "landing_page": "https://lls3llc.github.io/landers/credit-roadmap/"
+      }
+    },
+    {
+      "id": "CAM-005",
+      "name": "Debt Relief With Lloyd",
+      "directory": "drwl/",
+      "status": "ready-for-approval",
+      "destination": null,
+      "status_note": "Email inquiry only; checkout or lead capture backend not configured.",
+      "public_urls": {
+        "landing_page": "https://lls3llc.github.io/landers/drwl/"
+      }
     }
   ],
-  "example_entries_excluded": ["example-campaign/ is the kit's demo, not an LS3 campaign"]
+  "example_entries_excluded": [
+    "example-campaign/ is the kit's demo, not an LS3 campaign"
+  ]
 }
